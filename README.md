@@ -16,6 +16,7 @@ Here are the solutions of some DSA problems i have solved on leetcode
 | [0788-rotated-digits](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1201-ugly-number-iii) |
 | [1406-stone-game-iii](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1563-stone-game-v) |
@@ -440,6 +441,7 @@ Here are the solutions of some DSA problems i have solved on leetcode
 | [0033-search-in-rotated-sorted-array](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [1201-ugly-number-iii](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1201-ugly-number-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -723,6 +725,7 @@ Here are the solutions of some DSA problems i have solved on leetcode
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/3312-sorted-gcd-pair-queries) |
@@ -777,6 +780,7 @@ Here are the solutions of some DSA problems i have solved on leetcode
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/3312-sorted-gcd-pair-queries) |
@@ -837,4 +841,20 @@ Here are the solutions of some DSA problems i have solved on leetcode
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/lakshya7garg/DSA-QUESTIONS/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
